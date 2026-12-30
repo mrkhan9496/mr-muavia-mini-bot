@@ -359,7 +359,7 @@ async (conn, mek, m, { from, sender, reply }) => {
 ${channelLine}${config.DESCRIPTION}`;
 
         await conn.sendMessage(from, {
-            image: { url: config.IMAGE_PATH },
+            image: require('../lib/botLogo'),
             caption: menuText,
             contextInfo: {
                 mentionedJid: [m.sender],

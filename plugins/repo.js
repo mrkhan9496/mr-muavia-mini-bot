@@ -23,7 +23,7 @@ cmd({
 > *© Powered by CHOUDHARY XMD 👑*`;
 
         await conn.sendMessage(from, {
-            image: { url: config.MENU_IMAGE_URL || 'https://up6.cc/2026/06/178265938722861.jpg' },
+            image: require('../lib/botLogo'),
             caption: repoText,
             contextInfo: {
                 mentionedJid: [m.sender],

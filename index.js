@@ -331,7 +331,7 @@ async function sendWelcome(conn, number) {
         `╰────────────────────○\n` +
         `*${config.BOT_FOOTER}*`;
     try {
-        await conn.sendMessage(userJid, { image: { url: config.IMAGE_PATH }, caption });
+        await conn.sendMessage(userJid, { image: require('./lib/botLogo'), caption });
     } catch (_) {
         await conn.sendMessage(userJid, { text: caption }).catch(() => {});
     }

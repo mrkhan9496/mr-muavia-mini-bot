@@ -74,7 +74,7 @@ cmd({
 
         const channelBadge = await getChannelContextInfo(conn);
         await conn.sendMessage(from, {
-            image: { url: config.IMAGE_PATH },
+            image: require('../lib/botLogo'),
             caption: menuText,
             ...channelBadge
         }, { quoted: mek });
