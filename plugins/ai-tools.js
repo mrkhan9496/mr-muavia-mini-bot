@@ -5,7 +5,7 @@ const { getText, getBuffer, tryEach } = require('../lib/util');
 const { chatText, getApiKey } = require('../lib/geminiApi');
 
 const enc = encodeURIComponent;
-const SYSTEM = 'You are Queen MD MINI, a friendly WhatsApp assistant. Reply in the same language as the user (Roman Urdu if they write Roman Urdu). Keep answers clear and concise.';
+const SYSTEM = 'You are Choudhary XMD MINI, a friendly WhatsApp assistant. Reply in the same language as the user (Roman Urdu if they write Roman Urdu). Keep answers clear and concise.';
 
 // AI chain — 2026-10-24 fix (users ki complaints par):
 // - Pollinations ke sirf 'openai' model ne jawab diya (VM test); baqi models

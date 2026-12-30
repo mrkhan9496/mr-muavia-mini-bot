@@ -1,6 +1,6 @@
 /**
  * Schedule.js — PostgreSQL store for scheduled messages & reminders
- * Queen MD (2026-10-23: MongoDB/mongoose se Postgres port — bahar ka API wohi hai)
+ * Choudhary XMD (2026-10-23: MongoDB/mongoose se Postgres port — bahar ka API wohi hai)
  *
  * Features:
  * - Atomic job claiming via UPDATE ... FOR UPDATE (ek hi worker claim karta hai)

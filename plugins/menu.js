@@ -41,7 +41,7 @@ cmd({
         const seconds = Math.floor(uptime % 60);
 
         let menuText = `╭──────────────────────◇\n`;
-        menuText += `│  *🤖 Queen MD — MENU*\n`;
+        menuText += `│  *🤖 Choudhary XMD — MENU*\n`;
         menuText += `│──────────────────────\n`;
         menuText += `│ 👤 User: ${m.pushName || 'User'}\n`;
         menuText += `│ ⚡ Prefix: [ ${config.PREFIX} ]\n`;
@@ -70,7 +70,7 @@ cmd({
             menuText += `╰────────────────────◇\n\n`;
         }
 
-        menuText += `> *© Powered by QUEEN MD 👑*`;
+        menuText += `> *© Powered by CHOUDHARY XMD 👑*`;
 
         const channelBadge = await getChannelContextInfo(conn);
         await conn.sendMessage(from, {

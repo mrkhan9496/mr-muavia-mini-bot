@@ -1,5 +1,5 @@
 //---------------------------------------------------------------------------
-//           Queen MD - DRAMA / EPISODE DOWNLOADER
+//           Choudhary XMD - DRAMA / EPISODE DOWNLOADER
 //---------------------------------------------------------------------------
 //  🚀 Engine: lib/ytVideo.js (2026-10-23) — wahi jo .video ka hai.
 //  Pehle ye command sirf Jawad-Tech API par tha jo DEAD hai (HTTP 500);
@@ -32,7 +32,7 @@ cmd({
             `🎞️ *Title:* ${meta.title}\n` +
             (meta.channel ? `📺 *Channel:* ${meta.channel}\n` : '') +
             `⏱️ *Duration:* ${meta.durationText}\n` +
-            `\n_📥 Episode file tayyar ho rahi hai..._\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ QUEEN MD 👑`;
+            `\n_📥 Episode file tayyar ho rahi hai..._\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ CHOUDHARY XMD 👑`;
         await conn.sendMessage(from, { image: { url: meta.thumbnail }, caption: infoText }, { quoted: mek });
         await conn.sendMessage(from, { react: { text: "⏳", key: mek.key } });
 
@@ -48,7 +48,7 @@ cmd({
             document: buf,
             fileName: `${safeName}.mp4`,
             mimetype: 'video/mp4',
-            caption: `🎬 *${meta.title}*\n\n*© ᴘᴏᴡᴇʀᴇᴅ ʙʏ QUEEN MD 👑`
+            caption: `🎬 *${meta.title}*\n\n*© ᴘᴏᴡᴇʀᴇᴅ ʙʏ CHOUDHARY XMD 👑`
         }, { quoted: mek });
 
         await conn.sendMessage(from, { react: { text: "✅", key: mek.key } });

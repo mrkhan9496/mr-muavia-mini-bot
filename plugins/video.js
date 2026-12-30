@@ -1,5 +1,5 @@
 //---------------------------------------------------------------------------
-//           Queen MD - YOUTUBE VIDEO DOWNLOADER
+//           Choudhary XMD - YOUTUBE VIDEO DOWNLOADER
 //---------------------------------------------------------------------------
 //  🚀 Engine: lib/ytVideo.js (2026-10-23 upgrade)
 //  Search: YOUTUBE_API_KEY ho to official YouTube Data API v3 (cached),
@@ -41,7 +41,7 @@ cmd(
         (meta.channel ? `🎬 *Channel:* ${meta.channel}\n` : '') +
         `⏱️ *Duration:* ${meta.durationText}\n` +
         (meta.views ? `👁️ *Views:* ${Number(meta.views).toLocaleString()}\n` : '') +
-        `\n_📥 Processing your video file, please wait..._\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ QUEEN MD 👑`;
+        `\n_📥 Processing your video file, please wait..._\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ CHOUDHARY XMD 👑`;
       await conn.sendMessage(from, { image: { url: meta.thumbnail }, caption: infoText }, { quoted: mek });
       await conn.sendMessage(from, { react: { text: "⏳", key: mek.key } });
 
@@ -59,7 +59,7 @@ cmd(
         {
           video: buf,
           mimetype: "video/mp4",
-          caption: `✅ *${meta.title}*\n\n*🚀 Powered by QUEEN MD 👑*`,
+          caption: `✅ *${meta.title}*\n\n*🚀 Powered by CHOUDHARY XMD 👑*`,
           contextInfo: {
             externalAdReply: {
               title: "YT VIDEO DOWNLOADER",

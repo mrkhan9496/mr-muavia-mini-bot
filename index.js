@@ -1,5 +1,5 @@
 /* ==========================================================================
- *  👑 Queen MD  —  Multi-user WhatsApp Bot  (Heroku + MongoDB ready)
+ *  👑 Choudhary XMD  —  Multi-user WhatsApp Bot  (Heroku + MongoDB ready)
  * --------------------------------------------------------------------------
  *  Kya karta hai:
  *   • Web page (/) par koi bhi apna number daal kar PAIR CODE le sakta hai
@@ -95,7 +95,7 @@ const OWNER_NUMBERS = String(config.OWNER_NUMBER || '')
  * ========================================================================== */
 const ICONS = { info: '📝', success: '✅', error: '❌', warning: '⚠️', debug: '🐛' };
 function log(message, type = 'info') {
-    console.log(`${ICONS[type] || '📝'} [Queen MD] ${new Date().toISOString()}: ${message}`);
+    console.log(`${ICONS[type] || '📝'} [Choudhary XMD] ${new Date().toISOString()}: ${message}`);
 }
 
 /* ==========================================================================
@@ -441,7 +441,7 @@ async function startSession(rawNumber, { res = null, restore = false } = {}) {
             markOnlineOnConnect: SETTINGS.MARK_ONLINE,
             // 2026-10-27 FIX (retry spam): store mein na mile to undefined
             // return karo, koi fabricated text NAHI. Pehle yahan BOT_NAME
-            // ('Queen MD') fabricate hota tha — Baileys ka retry handler
+            // ('Choudhary XMD') fabricate hota tha — Baileys ka retry handler
             // (messages-recv.js sendMessagesAgain) us fabricated text ko
             // asal message samajh kar group mein dobara bhej deta tha, aur
             // wo resend spamGuard ko bypass karta tha (relayMessage ka
@@ -460,7 +460,7 @@ async function startSession(rawNumber, { res = null, restore = false } = {}) {
         sessionRegistry.register(number, session);
         store.bind(conn.ev);
         addConnHelpers(conn);
-        installSpamGuard(conn, config.BOT_NAME); // 2026-10-26 kill-switch: exact 'Queen MD' text kabhi na jaye
+        installSpamGuard(conn, config.BOT_NAME); // 2026-10-26 kill-switch: exact 'Choudhary XMD' text kabhi na jaye
         setupCallHandler(conn, number);
 
         /* ---------------- creds save (MongoDB) ---------------- */

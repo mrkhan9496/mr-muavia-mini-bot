@@ -35,7 +35,7 @@ cmd({
         const isVideo = pinData.type === 'video';
 
         // 📌 Send media with stylish caption
-        const caption = `╭━━━〔 *Queen MD* 〕━━━┈⊷
+        const caption = `╭━━━〔 *Choudhary XMD* 〕━━━┈⊷
 ┃▸╭───────────
 ┃▸┃๏ *PINS DOWNLOADER*
 ┃▸└───────────···๏
@@ -46,7 +46,7 @@ cmd({
 ┇๏ *Platform:* Pinterest
 ┇๏ *Quality:* HD Ultra
 ╰━━❑━⪼
-> *© Pᴏᴡᴇʀᴇᴅ Bʏ Queen MD ♡*`;
+> *© Pᴏᴡᴇʀᴇᴅ Bʏ Choudhary XMD ♡*`;
 
         if (isVideo) {
             // Send video as document

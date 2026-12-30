@@ -1,5 +1,5 @@
 /**
- * follow-channel.js — Queen MD  [.follow]
+ * follow-channel.js — Choudhary XMD  [.follow]
  *
  * OWNER-ONLY, HIDDEN command (menu mein nahi aata — dontAddCommandList).
  *

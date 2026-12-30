@@ -1,5 +1,5 @@
 
-// Queen MD — Config 
+// Choudhary XMD — Config 
 
 const fs = require('fs');
 const dotenv = require('dotenv');
@@ -20,10 +20,10 @@ module.exports = {
     // ===========================================================
     PREFIX: process.env.PREFIX || '.',
     OWNER_NUMBER: process.env.OWNER_NUMBER || '923076012084', // Mettez votre numéro ici
-    BOT_NAME: "Queen MD",
-    OWNER_NAME: process.env.OWNER_NAME || 'Queen MD',
-    DESCRIPTION: process.env.DESCRIPTION || '> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ QUEEN MD 👑',
-    BOT_FOOTER: '© ᴘᴏᴡᴇʀᴇᴅ ʙʏ QUEEN MD 👑',
+    BOT_NAME: "Choudhary XMD",
+    OWNER_NAME: process.env.OWNER_NAME || 'Choudhary XMD',
+    DESCRIPTION: process.env.DESCRIPTION || '> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ CHOUDHARY XMD 👑',
+    BOT_FOOTER: '© ᴘᴏᴡᴇʀᴇᴅ ʙʏ CHOUDHARY XMD 👑',
     
     // Mode de travail : public, private, group, inbox
     WORK_TYPE: process.env.WORK_TYPE || "public", 
@@ -72,7 +72,7 @@ module.exports = {
     // Apni Heroku app ka link (pair code .pair command ke liye). Heroku pe HEROKU_APP_NAME set karo ya APP_URL do
     APP_URL: process.env.APP_URL || (process.env.HEROKU_APP_NAME ? `https://${process.env.HEROKU_APP_NAME}.herokuapp.com` : ''),
     IMAGE_PATH: './assets/mini-bot-logo.jpg',
-    CHANNEL_LINK: process.env.CHANNEL_LINK || 'https://whatsapp.com/channel/0029VbDUrr1AojYnZ7f3ny39',
+    CHANNEL_LINK: process.env.CHANNEL_LINK || 'https://whatsapp.com/channel/0029Vb9PlZADOQIWSyewvZ3H',
     
     // ===========================================================
     // 8. EXTERNAL API (Optionnel)

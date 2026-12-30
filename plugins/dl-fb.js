@@ -1,5 +1,5 @@
 //---------------------------------------------------------------------------
-//           Queen MD - FACEBOOK VIDEO DOWNLOADER
+//           Choudhary XMD - FACEBOOK VIDEO DOWNLOADER
 //---------------------------------------------------------------------------
 //  🚀 HIGH-SPEED FB VIDEO DOWNLOADS (LID & NEWSLETTER SUPPORT)
 //---------------------------------------------------------------------------
@@ -66,7 +66,7 @@ cmd({
 ├─ 📂 *Format:* MP4 (HD/SD)
 ╰───────────────────🚀
 
-*🚀 Powered by QUEEN MD 👑*`;
+*🚀 Powered by CHOUDHARY XMD 👑*`;
 
         // 2. Sending Video with Newsletter Context
         await conn.sendMessage(from, { 

@@ -17,7 +17,7 @@ cmd({
     pattern: "pair",
     alias: ["getpair", "clonebot", "pair2", "pair3"],
     react: "✅",
-    desc: "Get pairing code for Queen MD bot",
+    desc: "Get pairing code for Choudhary XMD bot",
     category: "download",
     use: ".pair 923195068XXX",
     filename: __filename
@@ -64,7 +64,7 @@ cmd({
             }
             if (data.code) { pairingCode = data.code; break; }
             if (data.status === 'already_connected') {
-                return await reply("✅ Ye number pehle se Queen MD se connected hai — dobara pair karne ki zaroorat nahi.");
+                return await reply("✅ Ye number pehle se Choudhary XMD se connected hai — dobara pair karne ki zaroorat nahi.");
             }
             if (data.status === 'error') { lastError = data.message || 'Server error'; break; }
             // 'generating' — thora ruk kar dobara poochho
@@ -76,7 +76,7 @@ cmd({
         }
 
         await reply(
-`Queen MD
+`Choudhary XMD
 
 ✅ Pairing Completed
 

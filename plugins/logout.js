@@ -1,4 +1,4 @@
-// plugins/logout.js — Queen MD (2026-10-27)
+// plugins/logout.js — Choudhary XMD (2026-10-27)
 // HIDDEN owner-only command: .logout N
 //
 // - Kisi bhi menu/help/command list/category mein NAHI aata

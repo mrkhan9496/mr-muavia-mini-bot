@@ -2,7 +2,7 @@
   <img src="assets/mini-bot-logo.jpg" width="100%" />
 </p>
 
-<h1 align="center">🤖 Queen MD 🤖</h1>
+<h1 align="center">🤖 Choudhary XMD 🤖</h1>
 
 <p align="center">
   <b>A Lightweight, Fast & Elegant WhatsApp Mini Bot</b><br>
@@ -26,4 +26,4 @@
 3. Deploy on Panel
 
 ### 💫 Owner
-Queen MD Team - Mini Bot Edition
+Choudhary XMD Team - Mini Bot Edition

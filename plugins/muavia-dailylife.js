@@ -1,10 +1,10 @@
 /**
- * muavia-dailylife.js — Queen MD
+ * muavia-dailylife.js — Choudhary XMD
  * DAILY LIFE reply commands — rozmarra ke Roman Urdu replies.
  * Ported from old muavia-mini-bot (commands/dailylife.js).
  *
  * NOTE: Source mein ye COMMANDS hain (.salam, .bye, etc.), auto-replies nahi.
- * Queen MD format mein cmd({ pattern }) ke taur par port kiye gaye.
+ * Choudhary XMD format mein cmd({ pattern }) ke taur par port kiye gaye.
  *
  * Usage:
  *   .salam                  -> isi chat mein reply
@@ -13,7 +13,7 @@
 
 const { cmd } = require('../inconnuboy');
 
-const FOOTER = '\n\n> *© Powered by QUEEN MD 👑*';
+const FOOTER = '\n\n> *© Powered by CHOUDHARY XMD 👑*';
 
 const REPLIES = {
     // 1. Salam aur Greetings
@@ -82,7 +82,7 @@ const DESCS = {
     allahhafiz: 'Allah Hafiz reply',
 };
 
-// Har command ke liye Queen MD cmd() register karo
+// Har command ke liye Choudhary XMD cmd() register karo
 for (const [pattern, text] of Object.entries(REPLIES)) {
     cmd({
         pattern: pattern,
